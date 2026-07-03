@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cosmic-dark: #030014;
+  --color-cosmic-card: rgba(10, 10, 20, 0.6);
+  --color-cosmic-indigo: #6366f1;
+  --color-cosmic-purple: #a855f7;
+  --color-cosmic-pink: #ec4899;
+  --color-cosmic-cyan: #06b6d4;
+
+  --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+body {
+  margin: 0;
+  background-color: #030014;
+  color: #f8fafc;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* Custom modern scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #030014;
+}
+::-webkit-scrollbar-thumb {
+  background: #1f1a3a;
+  border-radius: 9999px;
+  border: 2px solid #030014;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6366f1;
+}
+
+/* Scroll Snap/Custom animations for smooth transitions */
+.glassmorphism {
+  background: rgba(10, 10, 20, 0.45);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glow-card:hover {
+  box-shadow: 0 0 25px rgba(139, 92, 246, 0.35);
+  border-color: rgba(139, 92, 246, 0.4);
+}
