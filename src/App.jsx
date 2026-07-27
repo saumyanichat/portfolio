@@ -574,7 +574,7 @@ function App() {
           <div className="flex flex-col items-center text-center p-4 bg-white/[0.02] border border-white/5 rounded-2xl backdrop-blur-md">
             <GraduationCap className="text-cosmic-purple mb-2" size={24} />
             <h3 className="text-3xl font-extrabold">
-              <CountUp end={9.27} decimals={2} />
+              <CountUp end={9.36} decimals={2} />
             </h3>
             <p className="text-xs text-slate-400 mt-1 uppercase tracking-wider font-semibold">B.Tech CGPA</p>
           </div>
@@ -891,7 +891,7 @@ function App() {
                 </div>
                 <div className="w-full md:w-[45%] pl-12 md:pl-0 mt-2 md:mt-0 md:order-1 md:text-right">
                   <p className="text-slate-400 text-sm leading-relaxed">
-                    Pursuing B.Tech degree with a current CGPA of 9.27/10.0. Recipient of Cybage Khushboo Academic Scholarship. Promoted to Data & Management Head for PICT NSS.
+                    Pursuing B.Tech degree with a current CGPA of 9.36/10.0. Recipient of Cybage Khushboo Academic Scholarship. Promoted to Data & Management Head for PICT NSS.
                   </p>
                 </div>
               </div>
